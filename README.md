@@ -8,6 +8,8 @@
 [![Checks](https://img.shields.io/badge/checks-145%2F145-2da44e)](#verification-harness)
 [![NC2.5 anchor](https://img.shields.io/badge/NC2.5%20v2.1-10.17605%2FOSF.IO%2FNHTC5-0969da)](https://doi.org/10.17605/OSF.IO/NHTC5)
 
+> GitHub does not set the formulas of the two texts. The articles [Non-Causal Non-Causality](https://petronus.eu/blog/non-causal-non-causality/) and [Reality Catches the Predicate](https://petronus.eu/blog/reality-catches-the-predicate/) on petronus.eu show all of them. Unsigned PDF reading copies are in [reading-copies/](reading-copies/), and the first page of each names the source it was typeset from.
+
 This repository contains the **Non-Causal Non-Causality** pair — the formal paper and its bridge essay — together with the pair map and the executable verification companion, as one citable unit of the NC2.5 (Navigational Cybernetics 2.5) corpus.
 
 A long-lived system is normally organised in causal order: observe the present, choose an action, predict its consequences, then test whether the resulting future is acceptable. This pair studies the reverse architectural order without asserting reverse physical causation. An authorised constitutive boundary is compiled into executable structural admissibility; together with a declared identity predicate, viability and dynamics it cuts the reachable continuations into a reservoir; the reservoir's prefix–fibre geometry determines the set of actions admissible in the present. A task optimizer may rank that set, but it is not granted authority to generate or rewrite its ground. Whether a protected target is reconstructible is treated separately, as a channel-relative question.
